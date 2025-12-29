@@ -1,0 +1,22 @@
+body {
+    background: linear-gradient(120deg, #89f7fe, #66a6ff);
+    font-family: Arial;
+    text-align: center;
+}
+
+.container {
+    background: white;
+    width: 400px;
+    margin: 100px auto;
+    padding: 30px;
+    border-radius: 10px;
+}
+
+button {
+    padding: 10px 20px;
+    background: #007BFF;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
